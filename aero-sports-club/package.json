@@ -1,0 +1,16 @@
+{
+  "name": "aero-sports-club",
+  "version": "1.0.0",
+  "description": "Aero Sports Club - 3D browser party sports with online multiplayer",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
